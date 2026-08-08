@@ -1,5 +1,5 @@
 # ==================================================
-# FlightWall Mini – Single Flight
+# nearby flight display Mini – Single Flight
 # Interstate 75W + 64x32 HUB75 + MicroPython
 # OpenSky + UTC Clock + METAR Flight Category
 # ==================================================
